@@ -1,18 +1,19 @@
 import Image from 'next/image'
+import styles from './Experiencia.module.css'
 
 const tareas = ['Redes', 'Atención al cliente', 'Ventas', 'Alquileres', 'Tasaciones']
 
 export default function Experiencia() {
   return (
-    <section className="band" id="experiencia">
+    <section className={'band ' + styles.experiencia} id="experiencia">
       <div className="wrap">
         <div className="cab">
           <h2 className="h2">Experiencia</h2>
           <p className="dato gris">Veranos + parte de 2026</p>
         </div>
 
-        <article className="art exp">
-          <Image className="exp-foto" src="/fotos/imar.webp" alt="Logo de Inmobiliaria Imar" width={447} height={447} />
+        <article className={'art ' + styles.tarjeta}>
+          <Image className={styles.logo} src="/fotos/imar.webp" alt="Logo de Inmobiliaria Imar" width={447} height={447} />
           <div className="info">
             <span className="num">Rookie, ventas y redes</span>
             <h3 className="h3">Inmobiliaria Imar</h3>

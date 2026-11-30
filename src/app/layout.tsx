@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from 'next'
+import './globals.css'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import { archivo, mono } from './fuentes'
-import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Aaron Wuler | Moda, Ecommerce y Software',

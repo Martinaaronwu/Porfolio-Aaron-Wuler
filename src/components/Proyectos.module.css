@@ -1,0 +1,75 @@
+.grilla {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+/* raw design, la tarjeta grande */
+.principal {
+  background: var(--negro);
+  border-color: #33352c;
+}
+.dibujo {
+  background: var(--gris-osc);
+  padding: clamp(12px, 3vw, 28px);
+}
+
+.metrica {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 16px;
+  background: var(--lima);
+  color: var(--negro);
+}
+.metrica b {
+  flex: none;
+  font-family: var(--display);
+  font-variation-settings: 'wdth' 62;
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 0.8;
+}
+.metrica span {
+  font-weight: 600;
+  line-height: 1.25;
+  max-width: 22ch;
+}
+
+/* problema / que hice / resultado */
+.pqr {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+.pqr div {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--linea);
+}
+.pqr dt {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--gris);
+  padding-top: 2px;
+}
+.pqr dd { margin: 0; font-size: 15px; }
+
+@media (min-width: 760px) {
+  .grilla { grid-template-columns: repeat(6, 1fr); }
+  .principal {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+  .dibujo { border-right: 1px solid var(--linea); }
+  .ancho, .angosto { grid-column: span 3; }
+  .ancho :global(.img) { aspect-ratio: 16 / 10; }
+}
+
+@media (min-width: 1100px) {
+  .ancho { grid-column: span 4; }
+  .angosto { grid-column: span 2; }
+}

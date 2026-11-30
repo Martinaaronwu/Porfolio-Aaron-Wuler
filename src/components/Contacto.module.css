@@ -1,0 +1,36 @@
+.contacto { border-top: 1px solid var(--linea); }
+
+.titulo {
+  font-size: clamp(56px, 15vw, 200px);
+  margin-top: 12px;
+}
+.titulo a { text-decoration: none; }
+.titulo a:hover { color: var(--lima); }
+
+.mail { margin-top: 18px; font-size: 18px; }
+
+/* el gap de 1px con fondo gris hace las lineas entre los cuadrados */
+.redes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  margin-top: 36px;
+  background: var(--linea);
+  border: 1px solid var(--linea);
+}
+.redes a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  min-height: 84px;
+  padding: 16px;
+  background: var(--negro);
+  text-decoration: none;
+}
+.redes a:hover { background: var(--gris-osc); }
+.redes a b { font-size: 18px; }
+
+@media (min-width: 760px) {
+  .redes { grid-template-columns: repeat(4, 1fr); }
+}

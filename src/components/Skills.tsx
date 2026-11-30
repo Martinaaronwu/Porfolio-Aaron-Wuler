@@ -1,3 +1,5 @@
+import styles from './Skills.module.css'
+
 // cada skill tiene al lado de donde la saque
 const columnas = [
   {
@@ -36,13 +38,13 @@ const columnas = [
 
 export default function Skills() {
   return (
-    <section className="skills band" id="skills">
+    <section className={styles.skills + ' band'} id="skills">
       <div className="wrap">
         <div className="cab">
           <h2 className="h2">Skills</h2>
-          <p className="dato gris">Ficha técnica / 3 talles</p>
+          <p className={'dato ' + styles.subtitulo}>Ficha técnica / 3 talles</p>
         </div>
-        <div className="tp">
+        <div className={styles.ficha}>
           {columnas.map((col) => (
             <section key={col.area}>
               <header>

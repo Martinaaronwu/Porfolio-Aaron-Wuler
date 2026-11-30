@@ -1,17 +1,19 @@
+import styles from './Sobre.module.css'
+
 export default function Sobre() {
   return (
-    <section className="sobre band" id="sobre">
-      <div className="wrap">
+    <section className={styles.sobre + ' band'} id="sobre">
+      <div className={'wrap ' + styles.grilla}>
         <div>
           <p className="dato gris" style={{ marginBottom: 14 }}>
             Sobre mí
           </p>
-          <p className="cuerpo">
+          <p className={styles.cuerpo}>
             Soy Aaron. Me muevo entre tres cosas: <strong>ropa, ecommerce y software</strong>. Lo que más me interesa
             es donde se cruzan: diseñar la prenda, programar la herramienta que hace todo más rápido y, más adelante,
             armar mi propia tienda online.
           </p>
-          <div className="quien">
+          <div className={styles.quien}>
             <p>
               Me encanta aprender, pero no por aprender: aprendo de las personas, de cómo se comunican, de cómo se
               comportan y de lo que saben. Me apasionan la psicología y el lenguaje corporal, y leer a la gente es algo
@@ -24,7 +26,7 @@ export default function Sobre() {
           </div>
         </div>
 
-        <dl className="datos">
+        <dl className={styles.datos}>
           <div>
             <dt>Base</dt>
             <dd>Belgrano, Buenos Aires</dd>

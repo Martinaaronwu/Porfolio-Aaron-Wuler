@@ -1,0 +1,11 @@
+.footer {
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--linea);
+}
+
+.fila {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
