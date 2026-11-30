@@ -29,7 +29,11 @@
   text-decoration: none;
 }
 .redes a:hover { background: var(--gris-osc); }
-.redes a b { font-size: 18px; }
+.redes a b {
+  /* en el celu un poco mas chica, sino el mail y el github no entran */
+  font-size: clamp(15px, 4.2vw, 18px);
+  overflow-wrap: anywhere;
+}
 
 @media (min-width: 760px) {
   .redes { grid-template-columns: repeat(4, 1fr); }
