@@ -1,0 +1,42 @@
+.despiece {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.pieza {
+  fill: #24262b;
+  stroke: var(--blanco);
+  stroke-width: 1.6;
+}
+/* bolsillo y puños, un poco mas claros */
+.piezaOscura {
+  fill: #2d3036;
+  stroke: var(--blanco);
+  stroke-width: 1.6;
+}
+
+/* costuras */
+.cos {
+  fill: none;
+  stroke: var(--lima);
+  stroke-width: 1.3;
+  stroke-dasharray: 5 4;
+}
+
+/* lineas de medidas */
+.cota { stroke: var(--gris); stroke-width: 1; }
+.cotaPunteada {
+  stroke: var(--gris);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+
+.sombra { fill: #000; opacity: 0.35; }
+
+.despiece text {
+  font-family: var(--mono);
+  font-size: 17px;
+  fill: var(--blanco);
+}
+.despiece text.gris { fill: var(--gris); }
