@@ -7,8 +7,6 @@
 .titulo a { text-decoration: none; }
 .titulo a:hover { color: var(--lima); }
 
-.mail { margin-top: 18px; font-size: 18px; }
-
 /* el gap de 1px con fondo gris hace las lineas entre los cuadrados */
 .redes {
   display: grid;

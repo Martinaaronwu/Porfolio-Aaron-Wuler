@@ -75,6 +75,5 @@ completar tiene la clase `falta` (se ve en gris y en italica).
 
 ## Pendiente
 
-- [ ] Link directo de LinkedIn
 - [ ] Completar resultados de Llavi y el estado de RAW
 - [ ] Paginas de ecommerce y llavi
