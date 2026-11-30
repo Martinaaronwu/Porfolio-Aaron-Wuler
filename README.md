@@ -52,13 +52,18 @@ src/
   app/
     layout.tsx        -> el html base, nav y footer
     page.tsx          -> la home, junta todas las secciones
-    globals.css       -> todos los estilos
+    globals.css       -> colores, fuentes y las clases que uso en todos lados
     fuentes.ts        -> las fuentes (archivo y jetbrains mono, en local)
     proyectos/
-      raw-design/     -> la pagina del case study de raw
+      raw-design/     -> la pagina del case study de raw (con su page.module.css)
   components/         -> una seccion por archivo (Hero, Sobre, Proyectos, etc)
+                         cada una con su .module.css al lado
   fonts/
 ```
+
+Los estilos de cada seccion estan en su `.module.css` (CSS Modules de Next), asi
+no se pisan las clases entre secciones. En `globals.css` quedan solo las cosas que
+se repiten: titulos (`.mega`, `.h2`, `.h3`), el boton, las tarjetas, etc.
 
 Los textos estan escritos directo en cada componente. Lo que todavia falta
 completar tiene la clase `falta` (se ve en gris y en italica).
