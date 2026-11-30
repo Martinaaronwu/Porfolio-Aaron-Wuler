@@ -5,7 +5,7 @@ Mi pagina personal: moda, ecommerce y software.
 Esta hecha con **Next.js** y **TypeScript**. Se exporta como sitio estatico (todo queda
 en html, css y js en la carpeta `out/`), asi que se puede subir a cualquier lado.
 
-**Pagina publicada:** (poner el link de vercel cuando este)
+**Pagina publicada:** https://porfolio-aaron-wuler.vercel.app
 
 ## Como correrlo
 
@@ -73,4 +73,3 @@ completar tiene la clase `falta` (se ve en gris y en italica).
 - [ ] Link directo de LinkedIn
 - [ ] Completar resultados de Llavi y el estado de RAW
 - [ ] Paginas de ecommerce y llavi
-- [ ] Poner el link de vercel aca arriba
