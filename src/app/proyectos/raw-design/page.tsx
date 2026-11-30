@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import Buzo from '@/components/Buzo'
+import styles from './page.module.css'
 
 const bajada =
   'Una web app para diseñar ropa como si fuera Lego, con medidas reales y el techpack listo para la fábrica.'
@@ -23,20 +24,20 @@ const modulos = [
 export default function RawDesign() {
   return (
     <main>
-      <section className="cs-top">
+      <section className={styles.top}>
         <div className="wrap">
-          <Link className="volver" href="/#proyectos">
+          <Link className={styles.volver} href="/#proyectos">
             ← Volver a proyectos
           </Link>
-          <p className="dato lima">01 / Case study</p>
-          <h1 className="mega">
+          <p className={'dato lima ' + styles.subtitulo}>01 / Case study</p>
+          <h1 className={'mega ' + styles.titulo}>
             RAW
             <br />
             Design
           </h1>
-          <p className="bajada">{bajada}</p>
+          <p className={styles.bajada}>{bajada}</p>
 
-          <dl className="ficha">
+          <dl className={styles.ficha}>
             <div>
               <dt>Rol</dt>
               <dd>Backend y producto</dd>
@@ -53,7 +54,7 @@ export default function RawDesign() {
               <dt>Estado</dt>
               <dd className="falta">completar</dd>
             </div>
-            <div className="dest">
+            <div className={styles.destacado}>
               <dt>Validación</dt>
               <dd>80% lo usaría</dd>
             </div>
@@ -61,29 +62,29 @@ export default function RawDesign() {
         </div>
       </section>
 
-      <section className="cs-hero">
-        <div className="wrap marco">
+      <section className={styles.capturas}>
+        <div className={'wrap ' + styles.marco}>
           <Image
-            className="captura"
+            className={styles.captura}
             src="/fotos/raw-editor.webp"
             alt="Editor de RAW con una remera de denim y el panel de texturas"
             width={1254}
             height={564}
             priority
           />
-          <div className="caja-buzo">
+          <div className={styles.cajaBuzo}>
             <Buzo />
           </div>
         </div>
       </section>
 
       <div className="wrap">
-        <section className="paso">
+        <section className={styles.paso}>
           <div>
-            <p className="n">01</p>
+            <p className={styles.numero}>01</p>
             <h2 className="h3">Problema</h2>
           </div>
-          <div className="cuerpo">
+          <div className={styles.cuerpo}>
             <p>
               Diseñar una prenda hoy es saltar entre un programa de dibujo, una planilla de medidas y un techpack armado
               a mano. Cada salto es un lugar donde se pierde información antes de llegar a la fábrica.
@@ -92,14 +93,14 @@ export default function RawDesign() {
           </div>
         </section>
 
-        <section className="paso">
+        <section className={styles.paso}>
           <div>
-            <p className="n">02</p>
+            <p className={styles.numero}>02</p>
             <h2 className="h3">Qué hicimos</h2>
           </div>
-          <div className="cuerpo">
+          <div className={styles.cuerpo}>
             <p>Un editor donde la prenda se arma por partes y cada parte sabe sus medidas. Yo hice el backend en Supabase.</p>
-            <div className="modulos">
+            <div className={styles.modulos}>
               {modulos.map((m) => (
                 <div key={m[0]}>
                   <b>{m[0]}</b>
@@ -110,14 +111,14 @@ export default function RawDesign() {
           </div>
         </section>
 
-        <section className="paso">
+        <section className={styles.paso}>
           <div>
-            <p className="n">03</p>
+            <p className={styles.numero}>03</p>
             <h2 className="h3">Validación</h2>
           </div>
-          <div className="cuerpo">
-            <div className="gran">
-              <span className="num">80%</span>
+          <div className={styles.cuerpo}>
+            <div className={styles.validacion}>
+              <span className={styles.porcentaje}>80%</span>
               <p>
                 de los encuestados lo usaría como su herramienta principal de diseño.
                 <br />
@@ -128,13 +129,13 @@ export default function RawDesign() {
         </section>
 
         {/* TODO: llenar esto cuando tengamos el mvp andando */}
-        <section className="paso">
+        <section className={styles.paso}>
           <div>
-            <p className="n">04</p>
+            <p className={styles.numero}>04</p>
             <h2 className="h3">Resultado y aprendizajes</h2>
           </div>
-          <div className="cuerpo">
-            <ul className="aprendi">
+          <div className={styles.cuerpo}>
+            <ul className={styles.aprendi}>
               <li>
                 <span>A</span>
                 <p className="falta">Completar: qué funciona hoy (MVP, usuarios de prueba, demo).</p>
@@ -151,19 +152,19 @@ export default function RawDesign() {
           </div>
         </section>
 
-        <section className="paso">
+        <section className={styles.paso}>
           <div>
-            <p className="n">05</p>
+            <p className={styles.numero}>05</p>
             <h2 className="h3">Galería</h2>
           </div>
-          <div className="galeria">
+          <div className={styles.galeria}>
             <figure>
-              <Image className="captura" src="/fotos/raw-medidas.webp" alt="Editor de RAW" width={1254} height={564} />
+              <Image className={styles.captura} src="/fotos/raw-medidas.webp" alt="Editor de RAW" width={1254} height={564} />
               <figcaption className="dato gris">MEDIDAS EN CM</figcaption>
             </figure>
             <figure>
               <Image
-                className="captura"
+                className={styles.captura}
                 src="/fotos/raw-techpack.webp"
                 alt="Techpack generado por RAW"
                 width={1254}
@@ -173,7 +174,7 @@ export default function RawDesign() {
             </figure>
             <figure>
               <Image
-                className="captura"
+                className={styles.captura}
                 src="/fotos/raw-prendas.webp"
                 alt="Pantalla para elegir la prenda de un proyecto nuevo"
                 width={1254}
@@ -185,9 +186,9 @@ export default function RawDesign() {
         </section>
       </div>
 
-      <section className="sig-borde">
-        <div className="wrap sig">
-          <Link className="volver" href="/#proyectos">
+      <section className={styles.abajo}>
+        <div className={'wrap ' + styles.botones}>
+          <Link className={styles.volver} href="/#proyectos">
             ← Todos los proyectos
           </Link>
           <Link className="btn" href="/#contacto">

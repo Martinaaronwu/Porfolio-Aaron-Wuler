@@ -1,0 +1,192 @@
+/* arriba de todo: titulo, bajada y la ficha */
+.top { padding-block: clamp(28px, 5vw, 56px) clamp(32px, 5vw, 64px); }
+.subtitulo { margin-top: 20px; }
+.titulo {
+  font-size: clamp(76px, 17vw, 220px);
+  margin-top: 12px;
+}
+.bajada {
+  font-size: clamp(20px, 2.6vw, 28px);
+  line-height: 1.25;
+  font-weight: 600;
+  font-variation-settings: 'wdth' 90;
+  max-width: 30ch;
+  margin-top: 20px;
+}
+
+.volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  text-decoration: none;
+  color: var(--gris);
+  font-family: var(--mono);
+  font-size: 13px;
+}
+.volver:hover { color: var(--blanco); }
+
+.ficha {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 32px;
+  border: 1px solid var(--linea);
+}
+.ficha div {
+  padding: 14px 16px;
+  border-right: 1px solid var(--linea);
+  border-bottom: 1px solid var(--linea);
+}
+.ficha div:nth-child(2n) { border-right: 0; }
+.ficha dt {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--gris);
+}
+.ficha dd { margin: 4px 0 0; font-weight: 600; }
+/* el cuadrado verde del 80% */
+.ficha .destacado {
+  grid-column: 1 / -1;
+  background: var(--lima);
+  color: var(--negro);
+}
+.ficha .destacado dt { color: var(--negro); }
+
+@media (min-width: 900px) {
+  .ficha { grid-template-columns: repeat(5, 1fr); }
+  .ficha div { border-bottom: 0; }
+  .ficha div:nth-child(2n) { border-right: 1px solid var(--linea); }
+  .ficha div:last-child { border-right: 0; }
+  .ficha .destacado { grid-column: auto; }
+}
+
+/* captura del editor + el buzo */
+.capturas {
+  background: var(--gris-osc);
+  border-block: 1px solid var(--linea);
+  padding-block: clamp(20px, 4vw, 48px);
+}
+.marco { display: grid; gap: 16px; }
+.captura {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--linea);
+}
+.cajaBuzo {
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: var(--negro);
+  border: 1px solid var(--linea);
+}
+@media (min-width: 900px) {
+  .marco {
+    grid-template-columns: 1.4fr 0.6fr;
+    align-items: stretch;
+  }
+}
+
+/* cada parte del case study (problema, que hicimos, etc) */
+.paso {
+  display: grid;
+  gap: 18px;
+  padding-block: clamp(40px, 6vw, 72px);
+  border-bottom: 1px solid var(--linea);
+}
+.paso:last-child { border-bottom: 0; }
+.numero {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--lima);
+}
+.cuerpo { display: grid; gap: 18px; }
+.cuerpo > p { font-size: 18px; color: #d6d6d4; }
+@media (min-width: 900px) {
+  .paso { grid-template-columns: 220px 1fr; gap: 48px; }
+}
+
+.modulos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  background: var(--linea);
+  border: 1px solid var(--linea);
+}
+.modulos div {
+  background: var(--negro);
+  padding: 18px;
+  display: grid;
+  gap: 6px;
+}
+.modulos b { font-size: 17px; }
+.modulos span { color: #bdbdbb; font-size: 15px; }
+@media (min-width: 700px) {
+  .modulos { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1100px) {
+  .modulos { grid-template-columns: repeat(3, 1fr); }
+}
+
+.validacion {
+  display: grid;
+  gap: 20px;
+  align-items: center;
+}
+.porcentaje {
+  font-family: var(--display);
+  font-variation-settings: 'wdth' 62;
+  font-weight: 900;
+  font-size: clamp(120px, 22vw, 240px);
+  line-height: 0.8;
+  color: var(--lima);
+}
+.validacion p { font-size: 20px; }
+.validacion p span { font-size: 16px; }
+@media (min-width: 760px) {
+  .validacion { grid-template-columns: auto 1fr; gap: 36px; }
+}
+
+.aprendi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+.aprendi li {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 10px;
+  padding: 14px 0;
+  border-top: 1px dashed var(--linea);
+}
+.aprendi li span {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--lima);
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.galeria figure {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+@media (min-width: 760px) {
+  .galeria { grid-template-columns: repeat(2, 1fr); }
+  /* la primera ocupa todo el ancho */
+  .galeria figure:first-child { grid-column: 1 / -1; }
+}
+
+.abajo { border-top: 1px solid var(--linea); }
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 40px;
+}
